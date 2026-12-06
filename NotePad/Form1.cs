@@ -35,6 +35,7 @@ namespace NotePad
         private ToolStripStatusLabel wordsLabel;
         private ToolStripStatusLabel zoomLabel;
         private ToolStripStatusLabel encodingLabel;
+       
 
         private Timer countTimer;        // подсчёт слов с задержкой
         private Timer autosaveTimer;     // резервная копия на случай сбоя
