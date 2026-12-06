@@ -35,6 +35,7 @@ namespace NotePad
                 Hover = Hex(hover),
                 Border = Hex(border),
                 Text = Hex(text)
+               
             };
 
         private static readonly Preset[] presets =
